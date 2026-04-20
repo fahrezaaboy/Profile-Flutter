@@ -6,7 +6,7 @@ class Page2 extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: const Color.fromARGB(248, 251, 207, 234),
+      backgroundColor: const Color.fromARGB(179, 41, 37, 91),
       body: SafeArea(
         child: Column(
           children: [
@@ -17,7 +17,7 @@ class Page2 extends StatelessWidget {
                 children: [
                   IconButton(
                     icon: const Icon(Icons.arrow_back),
-                    color: const Color.fromARGB(255, 100, 99, 99),
+                    color: const Color.fromARGB(225, 255, 255, 255),
                     iconSize: 20,
                     onPressed: () => Navigator.pop(context),
                   ),
@@ -35,7 +35,7 @@ class Page2 extends StatelessWidget {
                     // Profile Avatar
                     CircleAvatar(
                       radius: 50,
-                      backgroundColor: Colors.white,
+                      backgroundColor: const Color.fromARGB(179, 41, 37, 91),
                       child: CircleAvatar(
                         radius: 47,
                         backgroundImage: AssetImage("images/profile.png"),
@@ -45,11 +45,11 @@ class Page2 extends StatelessWidget {
                     const SizedBox(height: 12),
 
                     const Text(
-                      'Salsa Amalia Rizkya',
+                      'Fahreza Aboy Firansyah',
                       style: TextStyle(
                         fontSize: 16,
                         fontWeight: FontWeight.w600,
-                        color: Color.fromARGB(255, 100, 99, 99),
+                        color: Color.fromARGB(255, 255, 255, 255),
                       ),
                     ),
 
@@ -60,11 +60,11 @@ class Page2 extends StatelessWidget {
                       width: double.infinity,
                       padding: const EdgeInsets.all(16),
                       decoration: BoxDecoration(
-                        color: const Color.fromARGB(251, 242, 146, 226),
+                        color: const Color.fromARGB(179, 41, 37, 91),
                         borderRadius: BorderRadius.circular(16),
                         boxShadow: [
                           BoxShadow(
-                            color: const Color.fromARGB(251, 242, 146, 226)
+                            color: const Color.fromARGB(179, 41, 37, 91)
                                 .withOpacity(0.4),
                             blurRadius: 8,
                             offset: const Offset(0, 4),
@@ -84,8 +84,7 @@ class Page2 extends StatelessWidget {
                           ),
                           SizedBox(height: 8),
                           Text(
-                            'Salsa Amalia Rizkya adalah seorang pelajar dari jurusan Pengembangan Perangkat Lunak dan Gim (PPLG) yang memiliki ketertarikan mendalam di bidang teknologi dan pengembangan perangkat lunak. '
-                            'Di luar kegiatan akademik, ia menikmati waktu luangnya dengan mendengarkan musik sebagai sumber inspirasi dan ketenangan.',
+                            'Halo Saya Fahreza Aboy Firansyah, siswa PPLG/RPL yang antusias dengan dunia software development. Saat ini, saya aktif mendalami pembuatan aplikasi web yang fungsional dengan desain yang bersih dan minimalis. Membangun proyek kreatif dan terus mengasah skill programming adalah cara saya berkontribusi dalam industri teknologi. perangkat lunak.',
                             style: TextStyle(
                               fontSize: 13,
                               color: Colors.white,
@@ -121,12 +120,12 @@ class Page2 extends StatelessWidget {
                             style: TextStyle(
                               fontSize: 15,
                               fontWeight: FontWeight.w700,
-                              color: Color.fromARGB(251, 242, 146, 226),
+                              color: Color.fromARGB(179, 41, 37, 91),
                             ),
                           ),
                           SizedBox(height: 8),
                           Text(
-                            'Selama menempuh pendidikan di jurusan PPLG, Salsa Amalia Rizkya telah aktif mengembangkan kompetensinya dalam bidang pemrograman dan pengembangan aplikasi. Ia memiliki pengalaman dalam membangun proyek berbasis web menggunakan HTML, CSS, dan JavaScript sebagai bagian dari pembelajaran praktik di sekolah.',
+                            'Selama menempuh pendidikan di jurusan PPLG, saya telah aktif mengembangkan kompetensinya dalam bidang pemrograman dan pengembangan aplikasi. Ia memiliki pengalaman dalam membangun proyek berbasis web menggunakan HTML, CSS, dan JavaScript sebagai bagian dari pembelajaran praktik di sekolah.',
                             style: TextStyle(
                               fontSize: 13,
                               color: Colors.black54,
@@ -135,7 +134,7 @@ class Page2 extends StatelessWidget {
                           ),
                           SizedBox(height: 12),
                           Text(
-                            'Selain itu, Salsa juga pernah terlibat dalam kegiatan pengembangan aplikasi mobile sebagai bagian dari tugas akhir jurusan, di mana ia berkontribusi dalam proses perancangan antarmuka pengguna hingga implementasi fitur. Pengalaman tersebut memperkuat kemampuannya dalam bekerja secara terstruktur dan berorientasi pada hasil.',
+                            'Sepanjang perjalanan pendidikan saya di jurusan PPLG, saya secara aktif mengasah keahlian di bidang pemrograman serta pembuatan aplikasi. Saya telah berpengalaman menyusun proyek berbasis web dengan memanfaatkan HTML, CSS, dan JavaScript sebagai bagian dari praktik di sekolah. Tak hanya itu, saya pun sempat berpartisipasi dalam pengembangan aplikasi mobile untuk tugas akhir, di mana peran saya mencakup perancangan antarmuka pengguna hingga eksekusi fitur-fiturnya. Pengalaman ini mempertajam kemampuan saya untuk bekerja secara sistematis dan fokus pada pencapaian hasil yang maksimal.',
                             style: TextStyle(
                               fontSize: 13,
                               color: Colors.black54,
@@ -161,7 +160,7 @@ class Page2 extends StatelessWidget {
                             offset: const Offset(0, 4),
                           ),
                         ],
-                      ),
+                      ),  
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
@@ -170,7 +169,7 @@ class Page2 extends StatelessWidget {
                             padding: const EdgeInsets.symmetric(
                                 horizontal: 16, vertical: 12),
                             decoration: const BoxDecoration(
-                              color: Color.fromARGB(251, 242, 146, 226),
+                              color: Color.fromARGB(179, 41, 37, 91),
                               borderRadius: BorderRadius.only(
                                 topLeft: Radius.circular(16),
                                 topRight: Radius.circular(16),
@@ -189,7 +188,7 @@ class Page2 extends StatelessWidget {
                           Divider(
                             height: 1,
                             thickness: 1,
-                            color: const Color.fromARGB(251, 242, 146, 226)
+                            color: const Color.fromARGB(179, 41, 37, 91)
                                 .withOpacity(0.3),
                             indent: 16,
                             endIndent: 16,
@@ -198,7 +197,7 @@ class Page2 extends StatelessWidget {
                           Divider(
                             height: 1,
                             thickness: 1,
-                            color: const Color.fromARGB(251, 242, 146, 226)
+                            color: const Color.fromARGB(179, 41, 37, 91)
                                 .withOpacity(0.3),
                             indent: 16,
                             endIndent: 16,

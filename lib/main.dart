@@ -33,7 +33,7 @@ class home extends StatelessWidget {
                 shape: RoundedRectangleBorder(
                   borderRadius: BorderRadius.circular(10.0),
                 ),
-                color: Color.fromARGB(148, 251, 207, 234),
+                color: Color.fromARGB(179, 41, 37, 91),
                 child: Center(
                   child: Column(
                     mainAxisAlignment: MainAxisAlignment.spaceEvenly,
@@ -43,12 +43,12 @@ class home extends StatelessWidget {
                         backgroundImage: AssetImage("images/profile.png"),
                       ),
                       Text(
-                        "Salsa Amalia Rizkya",
+                        "Fahreza Aboy Firansyah",
                         textAlign: TextAlign.center,
                         style: TextStyle(
                           fontSize: 25.0,
                           fontWeight: FontWeight.bold,
-                          color: Color.fromARGB(255, 128, 127, 127),
+                          color: Color.fromARGB(255, 255, 255, 255),
                         ),
                       ),
                       Text(
@@ -56,7 +56,7 @@ class home extends StatelessWidget {
                         textAlign: TextAlign.center,
                         style: TextStyle(
                           fontSize: 16,
-                          color: Color.fromARGB(255, 128, 127, 127),
+                          color: Color.fromARGB(255, 255, 255, 255),
                         ),
                       ),
                       TextButton(
